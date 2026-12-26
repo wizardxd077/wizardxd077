@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Ravi Pratap Singh. Bennett University 2023, Banaras Locomotive Works 2025, undisclosed AI role 2026, next stop 2027.">
+<style>text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;fill:#17202a}.n{font-size:46px;font-weight:600;letter-spacing:-.8px}.s{font-size:20px;fill:#505c69}.a{font-size:18px;font-weight:600}.b{font-size:16px;fill:#505c69}</style>
+<defs><filter id="m" x="-15%" y="-60%" width="130%" height="220%"><feGaussianBlur stdDeviation="4.5"/></filter></defs>
+<rect width="1000" height="300" rx="14" fill="#eef1f4"/>
+<text class="n" x="44" y="78">Ravi Pratap Singh</text>
+<text class="s" x="46" y="112">LLM evaluation, Python and data pipelines</text>
+<g fill="none" stroke="#c26a00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M56 205H468L518 155H806"/><path d="M806 155H944" stroke-dasharray="1 15"/></g>
+<g fill="#eef1f4" stroke="#17202a" stroke-width="5"><circle cx="56" cy="205" r="10"/><circle cx="306" cy="205" r="10"/><circle cx="572" cy="155" r="10"/><circle cx="806" cy="155" r="10" stroke="#c26a00"/></g>
+<text class="a" x="46" y="243">Bennett University</text><text class="b" x="46" y="267">B.Tech CSE, 2023</text>
+<text class="a" x="296" y="243">Banaras Locomotive Works</text><text class="b" x="296" y="267">Developer trainee, 2025</text>
+<text class="a" x="562" y="193" filter="url(#m)">Revealed later on</text><text class="b" x="562" y="217">Undisclosed, 2026</text>
+<text class="a" x="796" y="193">Next stop</text><text class="b" x="796" y="217">SDE or GenAI, 2027</text>
+</svg>
