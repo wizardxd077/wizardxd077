@@ -1,8 +1,5 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./2026-12-26-profile-banner-dark.svg">
-  <img src="./2026-12-26-profile-banner-light.svg" width="100%" alt="Ravi Pratap Singh: Bennett University 2023, Banaras Locomotive Works 2025, undisclosed AI role 2026, next stop SDE or GenAI in 2027">
-</picture>
+<img src="./2026-12-26-profile-banner-bold.png" width="100%" alt="Ship it. We ball. Ravi Pratap Singh: LLM evaluation, Python, data. Bennett University 2023, Banaras Locomotive Works 2025, undisclosed role 2026, next stop SDE or GenAI in 2027">
 </p>
 
 I'm a final-year computer science student at Bennett University, graduating in May 2027. I also evaluate large language models on contract: ranking answers against rubrics, writing adversarial prompts, and reviewing generated Python, Java and JavaScript.
